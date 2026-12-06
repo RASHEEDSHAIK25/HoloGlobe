@@ -1,0 +1,45 @@
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Backup files
+*backup*.py
+main_before_*.py
+*.bak
+
+# Experimental modules
+core/landmark_smoother.py
+core/gesture_stabilizer.py
+
+# Environment variables
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Assets pending redistribution checks
+assets/earth.jpg
+assets/hand_landmarker.task
